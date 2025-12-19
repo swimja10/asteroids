@@ -1,7 +1,7 @@
 import pygame
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 from logger import log_state
-
+# HELLLOOOOOO
 
 
 def main():
@@ -11,6 +11,7 @@ def main():
     while True:
         log_state()
         pygame.init()
+        
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
